@@ -1,0 +1,11 @@
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.app h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
